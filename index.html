@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitTrack – Your Personal Fitness Companion</title>
+<meta name="description" content="Track your workouts, monitor your fitness progress and build healthier habits with FitTrack.">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1220;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #101b2d;
+}
+
+.logo { font-size: 26px; font-weight: bold; color: #35d39a; }
+nav a { color: #ffffff; text-decoration: none; margin-left: 22px; }
+
+.hero {
+  text-align: center;
+  padding: 90px 20px 85px;
+  background: linear-gradient(135deg, #102d35, #14213d);
+}
+
+.hero h1 { font-size: 48px; margin-bottom: 18px; }
+.hero h1 span { color: #35d39a; }
+.hero p { max-width: 650px; margin: auto; color: #c5d2df; font-size: 18px; }
+
+.button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 30px;
+  background: #35d39a;
+  color: #071a18;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 9px;
+}
+
+.button:hover { background: #65e7b8; }
+
+section { padding: 65px 8%; text-align: center; }
+section h2 { font-size: 32px; margin-bottom: 15px; }
+.subtitle { color: #aebdce; margin-bottom: 35px; }
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.feature {
+  background: #172438;
+  padding: 28px 20px;
+  border-radius: 14px;
+  border: 1px solid #26374d;
+}
+
+.feature .emoji { font-size: 35px; }
+.feature h3 { margin: 12px 0; color: #35d39a; }
+
+.download { background: #102d35; }
+.download p { color: #d0dce5; }
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #9aabbd;
+  background: #080e19;
+  font-size: 14px;
+}
+
+@media(max-width: 600px) {
+  .hero h1 { font-size: 35px; }
+  header { padding: 18px 5%; }
+  nav a { margin-left: 10px; font-size: 13px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">💪 FitTrack</div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#download">Download</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Your Fitness Journey.<br><span>Your Progress.</span></h1>
+  <p>
+    Meet FitTrack – your personal fitness and workout tracking companion.
+    Track daily workouts, monitor your progress and build healthier habits.
+  </p>
+  <a class="button" href="#download">Get FitTrack</a>
+</div>
+
+<section id="features">
+  <h2>Everything You Need to Stay on Track</h2>
+  <p class="subtitle">Make every workout count with FitTrack.</p>
+
+  <div class="features">
+    <div class="feature">
+      <div class="emoji">🏋️</div>
+      <h3>Daily Workout Tracking</h3>
+      <p>Keep a record of your daily gym sessions and exercises.</p>
+    </div>
+
+    <div class="feature">
+      <div class="emoji">📊</div>
+      <h3>Progress Monitoring</h3>
+      <p>Follow your fitness journey and see how far you have progressed.</p>
+    </div>
+
+    <div class="feature">
+      <div class="emoji">🎯</div>
+      <h3>Fitness Goals</h3>
+      <p>Stay focused on your fitness goals and build better habits.</p>
+    </div>
+
+    <div class="feature">
+      <div class="emoji">📅</div>
+      <h3>Workout History</h3>
+      <p>Keep track of your workout activity over time.</p>
+    </div>
+  </div>
+</section>
+
+<section class="download" id="download">
+  <h2>Start Your Fitness Journey Today!</h2>
+  <p>FitTrack for Android. Your next fitness milestone starts here.</p>
+
+  <a class="button"
+     href="https://github.com/indokartbiz-cell/FitTrack-Downloads/releases/latest/download/FitTrack-v1.0.0.apk">
+     Download for Android
+  </a>
+
+  <p style="margin-top:18px;font-size:13px;">
+    Android installation: You may need to allow your browser or file manager
+    to install apps from this source.
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 FitTrack. All Rights Reserved.</p>
+  <p>Built for a healthier and stronger you.</p>
+</footer>
+
+</body>
+</html>
