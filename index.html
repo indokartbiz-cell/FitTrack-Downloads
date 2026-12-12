@@ -23,9 +23,9 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body { font-family: Arial, sans-serif; background: #0b1220; color: #ffffff; line-height: 1.6; }
-header { padding: 22px 8%; display: flex; justify-content: space-between; align-items: center; background: #101b2d; }
+header { position: relative; isolation: isolate; overflow: hidden; padding: 22px 8%; display: flex; justify-content: space-between; align-items: center; gap: 20px; background: linear-gradient(105deg, rgba(5,12,22,.97), rgba(12,30,43,.91), rgba(8,19,31,.97)), url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=85") center 42%/cover no-repeat; border-bottom: 1px solid rgba(53,211,154,.48); box-shadow: 0 8px 28px rgba(0,0,0,.32); }\nheader::after { content: ""; position: absolute; z-index: -1; width: 260px; height: 260px; right: 8%; top: -190px; border-radius: 50%; background: rgba(53,211,154,.20); filter: blur(55px); }
 .logo { font-size: 26px; font-weight: bold; color: #35d39a; }
-nav a { color: #fff; text-decoration: none; margin-left: 22px; }
+nav { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }\nnav a { color: #e8f2f2; text-decoration: none; margin-left: 0; padding: 9px 13px; border: 1px solid transparent; border-radius: 8px; font-size: 14px; font-weight: 600; letter-spacing: .2px; transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease; }\nnav a:hover { color: #071a18; background: #35d39a; border-color: #65e7b8; transform: translateY(-2px); }
 nav a:hover, footer a:hover { color: #65e7b8; }
 .hero { text-align: center; padding: 112px 20px 105px; background: linear-gradient(90deg, rgba(4,10,18,.94), rgba(4,10,18,.62), rgba(4,10,18,.35)), url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=85") center 45%/cover no-repeat; }
 .hero h1 { font-size: 48px; margin-bottom: 18px; line-height: 1.2; }
