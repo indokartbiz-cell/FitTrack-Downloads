@@ -73,6 +73,20 @@ section h2 { font-size: 32px; margin-bottom: 15px; }
 .download { background: #102d35; }
 .download p { color: #d0dce5; }
 
+.support { background: #0b1220; }
+.support-card {
+  max-width: 520px; margin: 28px auto 0; padding: 28px 22px;
+  background: #172438; border: 1px solid #26374d; border-radius: 16px;
+}
+.support-card p { color: #c5d2df; }
+.qr-image {
+  display: block; width: min(100%, 300px); height: auto;
+  margin: 22px auto; padding: 10px; background: #ffffff;
+  border-radius: 12px;
+}
+.support-note { color: #9aabbd !important; font-size: 13px; }
+
+
 footer {
   text-align: center;
   padding: 25px;
@@ -96,6 +110,7 @@ footer {
   <nav>
     <a href="#features">Features</a>
     <a href="#download">Download</a>
+    <a href="#support">Support</a>
   </nav>
 </header>
 
@@ -152,6 +167,19 @@ footer {
     Android installation: You may need to allow your browser or file manager
     to install apps from this source.
   </p>
+</section>
+
+
+<section class="support" id="support">
+  <h2>Support FitTrack ❤️</h2>
+  <p class="subtitle">Enjoying FitTrack? You can support its continued development with a voluntary contribution.</p>
+  <div class="support-card">
+    <p>Scan this UPI QR code with your preferred UPI app.</p>
+    <img class="qr-image"
+      src="https://raw.githubusercontent.com/indokartbiz-cell/FitTrack-Downloads/main/WhatsApp%20Image%202026-12-12%20at%205.24.33%20PM.jpeg"
+      alt="FitTrack voluntary support UPI QR code">
+    <p class="support-note">Contributions are completely optional. FitTrack remains free to download.</p>
+  </div>
 </section>
 
 <footer>
