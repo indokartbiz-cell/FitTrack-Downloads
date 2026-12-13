@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://indokartbiz-cell.github.io/FitTrack-Downloads/</loc>
-  </url>
-  <url>
-    <loc>https://indokartbiz-cell.github.io/FitTrack-Downloads/privacy-policy.html</loc>
-  </url>
+  <url><loc>https://getfittrack.in/</loc></url>
+  <url><loc>https://getfittrack.in/privacy-policy.html</loc></url>
+  <url><loc>https://getfittrack.in/fitness-guides/</loc></url>
+  <url><loc>https://getfittrack.in/fitness-guides/beginners-gym-guide.html</loc></url>
+  <url><loc>https://getfittrack.in/fitness-guides/weekly-gym-workout-schedule.html</loc></url>
+  <url><loc>https://getfittrack.in/fitness-guides/gym-warm-up-cool-down-guide.html</loc></url>
+  <url><loc>https://getfittrack.in/fitness-guides/how-to-track-gym-workout-progress.html</loc></url>
 </urlset>
