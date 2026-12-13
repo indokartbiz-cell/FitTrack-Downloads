@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Fitness Guides | FitTrack - Workout Tips & Gym Advice</title>
+
+  <meta name="description" content="Explore FitTrack fitness guides covering beginner gym workouts, weekly training plans, exercise techniques and workout progress tracking.">
+
+  <meta name="keywords" content="fitness guides, gym workouts, beginner fitness, workout plans, exercise tips, FitTrack">
+
+  <meta name="author" content="Indokartbiz">
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://getfittrack.in/fitness-guides/">
+
+  <meta property="og:title" content="Fitness Guides | FitTrack">
+  <meta property="og:description" content="Learn, train and improve with practical fitness guides from FitTrack.">
+  <meta property="og:url" content="https://getfittrack.in/fitness-guides/">
+  <meta property="og:type" content="website">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7f5;
+      color: #202820;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #101810;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      color: #8de13e;
+      font-size: 27px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-decoration: none;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #8de13e;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #101810, #203d20);
+      color: white;
+      text-align: center;
+      padding: 75px 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: #8de13e;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #d5e3d2;
+      font-size: 17px;
+    }
+
+    .section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 55px 22px;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+      font-size: 30px;
+      color: #182818;
+      margin-bottom: 8px;
+    }
+
+    .section-heading p {
+      color: #667166;
+    }
+
+    .guides {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+    }
+
+    .guide-card {
+      background: white;
+      border-radius: 13px;
+      padding: 27px;
+      border: 1px solid #e4eae2;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.05);
+      transition: transform 0.2s;
+    }
+
+    .guide-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .guide-icon {
+      font-size: 35px;
+      margin-bottom: 12px;
+    }
+
+    .guide-card h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #1b301b;
+    }
+
+    .guide-card p {
+      font-size: 14px;
+      color: #647064;
+      margin-bottom: 18px;
+    }
+
+    .guide-card a {
+      color: #398b16;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .guide-card a:hover {
+      text-decoration: underline;
+    }
+
+    .coming {
+      display: inline-block;
+      background: #edf6e8;
+      color: #397b20;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+
+    .about-box {
+      background: white;
+      border-left: 5px solid #8de13e;
+      padding: 30px;
+      border-radius: 10px;
+      margin-top: 45px;
+    }
+
+    .about-box h2 {
+      margin-bottom: 12px;
+      color: #203820;
+    }
+
+    .download {
+      background: #162416;
+      color: white;
+      text-align: center;
+      padding: 55px 20px;
+    }
+
+    .download h2 {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .download p {
+      color: #d3e0d0;
+      margin-bottom: 22px;
+    }
+
+    .download a {
+      display: inline-block;
+      background: #8de13e;
+      color: #142014;
+      text-decoration: none;
+      padding: 13px 28px;
+      border-radius: 7px;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #0c140c;
+      color: #c8d0c8;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 13px;
+    }
+
+    footer a {
+      color: #8de13e;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav a {
+        margin: 0 7px;
+        display: inline-block;
+      }
+
+      .hero {
+        padding: 55px 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a class="logo" href="/">FITTRACK</a>
+
+    <nav>
+      <a href="/">Home</a>
+      <a href="/fitness-guides/">Fitness Guides</a>
+      <a href="/privacy-policy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Learn. Train. <span>Grow Stronger.</span></h1>
+    <p>
+      Welcome to FitTrack Fitness Guides.
+      Explore practical workout information, gym training
+      tips and helpful guidance to support your fitness journey.
+    </p>
+  </section>
+
+  <main class="section">
+
+    <div class="section-heading">
+      <h2>Explore Our Fitness Guides</h2>
+      <p>Build your fitness knowledge, one step at a time.</p>
+    </div>
+
+    <div class="guides">
+
+      <article class="guide-card">
+        <div class="guide-icon">🏋️</div>
+        <h3>Beginner's Guide to Gym Workouts</h3>
+        <p>
+          New to the gym? Learn the basics of workout planning,
+          exercise selection and building a consistent routine.
+        </p>
+        <a href="/fitness-guides/beginners-gym-guide.html">
+          Read Beginner's Guide →
+        </a>
+      </article>
+
+      <article class="guide-card">
+        <div class="guide-icon">📅</div>
+        <span class="coming">Coming soon</span>
+        <h3>Weekly Gym Workout Schedule</h3>
+        <p>
+          Understand how to organise your weekly training
+          routine and allow time for recovery.
+        </p>
+      </article>
+
+      <article class="guide-card">
+        <div class="guide-icon">💪</div>
+        <span class="coming">Coming soon</span>
+        <h3>Chest Workout Guide</h3>
+        <p>
+          Explore common chest exercises, basic techniques
+          and useful workout planning tips.
+        </p>
+      </article>
+
+      <article class="guide-card">
+        <div class="guide-icon">🔥</div>
+        <span class="coming">Coming soon</span>
+        <h3>Back and Shoulder Workouts</h3>
+        <p>
+          Discover exercises for back and shoulder training
+          and learn about balanced workout routines.
+        </p>
+      </article>
+
+      <article class="guide-card">
+        <div class="guide-icon">📊</div>
+        <span class="coming">Coming soon</span>
+        <h3>How to Track Your Fitness Progress</h3>
+        <p>
+          Learn how recording workouts and reviewing training
+          history can help you understand your progress.
+        </p>
+      </article>
+
+      <article class="guide-card">
+        <div class="guide-icon">🎯</div>
+        <span class="coming">Coming soon</span>
+        <h3>Building Workout Consistency</h3>
+        <p>
+          Discover practical ways to establish a regular
+          training routine and stay focused on your goals.
+        </p>
+      </article>
+
+    </div>
+
+    <section class="about-box">
+      <h2>Why Follow FitTrack Fitness Guides?</h2>
+      <p>
+        Fitness is a journey that involves learning,
+        planning and consistency. Our goal is to provide
+        useful information that helps beginners and regular
+        gym enthusiasts understand workouts and organise
+        their training routines.
+      </p>
+      <p>
+        We believe that tracking your workouts and reviewing
+        your training history can help you stay organised
+        and motivated.
+      </p>
+    </section>
+
+  </main>
+
+  <section class="download">
+    <h2>Make Every Workout Count!</h2>
+    <p>
+      Stay organised and keep track of your gym workouts
+      with the FitTrack Android app.
+    </p>
+    <a href="https://github.com/indokartbiz-cell/FitTrack-Downloads/releases/latest/download/app-release.apk">
+      Download FitTrack
+    </a>
+  </section>
+
+  <footer>
+    <p>© 2026 FitTrack. Developed by Indokartbiz.</p>
+    <p>
+      <a href="/">Home</a> |
+      <a href="/privacy-policy.html">Privacy Policy</a> |
+      <a href="mailto:fittrack111@gmail.com">Contact Us</a>
+    </p>
+  </footer>
+
+</body>
+</html>
