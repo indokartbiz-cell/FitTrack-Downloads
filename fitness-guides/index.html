@@ -54,16 +54,15 @@
       text-decoration: none;
     }
 
+    nav { display:flex; flex-wrap:wrap; gap:8px; }
     nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 20px;
-      font-size: 14px;
+      color:white; text-decoration:none; padding:9px 13px;
+      border:1px solid rgba(141,225,62,.35); border-radius:9px;
+      background:rgba(0,0,0,.25); font-size:14px; font-weight:700;
+      transition:transform .2s ease, background .2s ease, color .2s ease;
     }
+    nav a:hover { color:#101810; background:#8de13e; transform:translateY(-2px); }
 
-    nav a:hover {
-      color: #8de13e;
-    }
 
     .hero {
       background: linear-gradient(135deg, #101810, #203d20);
@@ -246,9 +245,11 @@
     <a class="logo" href="/">FITTRACK</a>
 
     <nav>
-      <a href="/">Home</a>
-      <a href="/fitness-guides/">Fitness Guides</a>
-      <a href="/privacy-policy.html">Privacy</a>
+      <a href="/">🏠 Home</a>
+      <a href="/fitness-guides/">📚 Fitness Guides</a>
+      <a href="/fitness-guides/beginners-gym-guide.html">🏋️ Beginner Guide</a>
+      <a href="/fitness-guides/weekly-gym-workout-schedule.html">📅 Weekly Plan</a>
+      <a href="/privacy-policy.html">🔒 Privacy</a>
     </nav>
   </header>
 
@@ -290,6 +291,20 @@
           routine and allow time for recovery.
         </p>
         <a href="/fitness-guides/weekly-gym-workout-schedule.html">View Weekly Schedule →</a>
+      </article>
+
+      <article class="guide-card">
+        <div class="guide-icon">🔥</div>
+        <h3>Gym Warm-Up and Cool-Down Guide</h3>
+        <p>Learn a simple way to prepare for exercise, cool down gradually and build a repeatable routine.</p>
+        <a href="/fitness-guides/gym-warm-up-cool-down-guide.html">Read Warm-Up Guide →</a>
+      </article>
+
+      <article class="guide-card">
+        <div class="guide-icon">📈</div>
+        <h3>How to Track Your Gym Workout Progress</h3>
+        <p>Learn what to record, how to review your sessions and how to recognise progress over time.</p>
+        <a href="/fitness-guides/how-to-track-gym-workout-progress.html">Read Progress Guide →</a>
       </article>
 
       <article class="guide-card">
