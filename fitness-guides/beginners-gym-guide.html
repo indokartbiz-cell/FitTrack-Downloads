@@ -126,6 +126,13 @@
       nav a { margin: 0 7px; }
       .routine th, .routine td { padding: 8px; font-size: 13px; }
     }
+
+.exercise-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin:16px 0 26px}
+.exercise-photo{margin:0;overflow:hidden;border:1px solid #40503a;border-radius:12px;background:#191f16}
+.exercise-photo img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#252b24}
+.exercise-photo figcaption{padding:10px 12px;color:#cbd6c5;font-size:13px;line-height:1.5}
+@media(max-width:600px){.exercise-gallery{grid-template-columns:1fr}.exercise-photo img{aspect-ratio:16/9}}
+
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7645738994063344"
      crossorigin="anonymous"></script>
@@ -187,6 +194,10 @@
   <p>Most beginner workout routines include exercises that work different muscle groups. Here are some common examples.</p>
 
   <h3>Chest</h3>
+  <figure class="exercise-photo">
+  <img src="https://images.unsplash.com/photo-1534368270820-9de3d8053204?auto=format&fit=crop&w=1000&q=85" alt="Athlete performing a chest press movement in a gym" loading="lazy" decoding="async">
+  <figcaption>Chest example: a controlled pressing movement. Ask for help adjusting unfamiliar equipment.</figcaption>
+</figure>
   <ul>
     <li>Machine chest press</li>
     <li>Wall or incline push-ups</li>
@@ -194,6 +205,10 @@
   </ul>
 
   <h3>Back</h3>
+  <figure class="exercise-photo">
+  <img src="https://images.unsplash.com/photo-1603287681836-b174ce5074c2?auto=format&fit=crop&w=1000&q=85" alt="Athlete performing a back-focused pulling exercise" loading="lazy" decoding="async">
+  <figcaption>Back example: a pulling movement. Keep the torso steady and use a manageable resistance.</figcaption>
+</figure>
   <ul>
     <li>Lat pulldown</li>
     <li>Seated cable row</li>
@@ -201,6 +216,10 @@
   </ul>
 
   <h3>Shoulders</h3>
+  <figure class="exercise-photo">
+  <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1000&q=85" alt="Athlete performing a shoulder press with dumbbells" loading="lazy" decoding="async">
+  <figcaption>Shoulder example: a controlled overhead press. Use a comfortable range of motion.</figcaption>
+</figure>
   <ul>
     <li>Light dumbbell shoulder press</li>
     <li>Lateral raises with light weights</li>
@@ -208,12 +227,26 @@
   </ul>
 
   <h3>Arms</h3>
+  <div class="exercise-gallery"><figure class="exercise-photo">
+  <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1000&q=85" alt="Athlete performing a dumbbell arm exercise" loading="lazy" decoding="async">
+  <figcaption>Arms example: a dumbbell-based arm movement.</figcaption>
+</figure><figure class="exercise-photo">
+  <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=85" alt="Athlete performing a strength exercise with free weights" loading="lazy" decoding="async">
+  <figcaption>Free-weight example: begin with light resistance and avoid swinging.</figcaption>
+</figure></div>
   <ul>
     <li>Dumbbell bicep curls</li>
     <li>Triceps cable pushdowns</li>
   </ul>
 
   <h3>Legs</h3>
+  <div class="exercise-gallery"><figure class="exercise-photo">
+  <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=1000&q=85" alt="Athlete performing a lower-body strength exercise" loading="lazy" decoding="async">
+  <figcaption>Leg example: a lower-body strength movement. Keep each repetition controlled.</figcaption>
+</figure><figure class="exercise-photo">
+  <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=85" alt="Athlete exercising with weights in a gym" loading="lazy" decoding="async">
+  <figcaption>Choose a stance and range that feel stable and comfortable.</figcaption>
+</figure></div>
   <ul>
     <li>Bodyweight squats</li>
     <li>Leg press with manageable resistance</li>
@@ -221,6 +254,10 @@
   </ul>
 
   <h3>Core</h3>
+  <figure class="exercise-photo">
+  <img src="https://images.unsplash.com/photo-1666979289446-6e9ebb257091?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1200" alt="Athlete holding a plank exercise position on a gym floor" loading="lazy" decoding="async">
+  <figcaption>Core example: a plank variation. Keep the body aligned and stop if you feel pain.</figcaption>
+</figure>
   <ul>
     <li>Planks</li>
     <li>Bird-dog exercise</li>
