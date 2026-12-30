@@ -33,6 +33,16 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Cache existing homepage photographs locally
+        run: |
+          mkdir -p assets/homepage
+          curl --fail --location --retry 2 --max-time 45 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?fit=crop&w=1000&q=80&fm=jpg' -o assets/homepage/gym.jpg || rm -f assets/homepage/gym.jpg
+          curl --fail --location --retry 2 --max-time 45 'https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?fit=crop&w=1000&q=80&fm=jpg' -o assets/homepage/strength.jpg || rm -f assets/homepage/strength.jpg
+          curl --fail --location --retry 2 --max-time 45 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?fit=crop&w=1000&q=80&fm=jpg' -o assets/homepage/training.jpg || rm -f assets/homepage/training.jpg
+          for photo in assets/homepage/*.jpg; do
+            [ -f "$photo" ] || continue
+            if ! file --mime-type "$photo" | grep -q 'image/jpeg'; then rm -f "$photo"; fi
+          done
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
